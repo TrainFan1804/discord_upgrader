@@ -1,6 +1,3 @@
-> [!WARNING]
-> This software isn't working currently!
-
 # Discord Updater For Linux
 
 You are a Linux user and always need to install the newest version by hand?
