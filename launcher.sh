@@ -31,6 +31,6 @@ if [ ! -d "$TARGET_DIR" ]; then
     tar -xzf "$TEMP_DIR/$REMOTE_VERSION.tar.gz" -C "$TARGET_DIR" --strip-components=1
 fi
 
-if [ -f "$TARGET_DIR/Discord" ]; then
-    exec "$TARGET_DIR/Discord"
+if [ -f "$TARGET_DIR/discord" ]; then
+    exec "$TARGET_DIR/discord"
 fi
