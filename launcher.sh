@@ -21,6 +21,7 @@ DOWNLOAD_ARTIFACT="$TEMP_DIR/$REMOTE_VERSION.tar.gz"
 if [ ! -f "$DOWNLOAD_ARTIFACT" ]; then
     echo "Start dowloading Discord version $REMOTE_VERSION..."
     curl -L --fail "$DOWNLOAD_URL" -o "$DOWNLOAD_ARTIFACT"
+    echo "Version $REMOTE_VERSION is located in $DOWNLOAD_ARTIFACT"
 else
     echo "Found $DOWNLOAD_ARTIFACT in folder, skip download"
 fi
@@ -29,6 +30,7 @@ if [ ! -d "$TARGET_DIR" ]; then
     mkdir -p "$TARGET_DIR"
     echo "Start extracting"
     tar -xzf "$TEMP_DIR/$REMOTE_VERSION.tar.gz" -C "$TARGET_DIR" --strip-components=1
+    echo "Extraction actifact is located in $TARGET_DIR"
 fi
 
 if [ -f "$TARGET_DIR/discord" ]; then
