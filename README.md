@@ -1,3 +1,6 @@
+> [!WARNING]
+> This script doesn't work right now because discord is a b****
+
 # Discord Updater For Linux
 
 You are a Linux user and always need to install the newest version by hand?
